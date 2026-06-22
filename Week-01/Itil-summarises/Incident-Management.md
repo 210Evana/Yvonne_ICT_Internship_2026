@@ -1,0 +1,14 @@
+PRACTICE 1: INCIDENT MANAGEMENT
+What is it?
+
+Incident Management is the practice of restoring normal service operation as quickly as possible after something breaks or stops working. An "incident" in ITIL terms is any unplanned interruption to a service or reduction in the quality of a service. So when a server crashes, the internet goes down in an office, an app stops loading, or emails stop delivering — those are all incidents. The goal is not necessarily to find out why it happened (that's Problem Management's job), but simply to get things working again fast.
+The process follows a clear flow: detection → logging → classification and prioritization → diagnosis → resolution → closure. Each incident gets logged with details, assigned a priority based on how many people it affects and how critical the service is, and then routed to whoever can fix it fastest.
+Why does it matter?
+
+Every minute a service is down costs the organization — in lost productivity, lost revenue, frustrated users, and damaged reputation. Incident Management creates a structured, repeatable way to respond so that teams aren't scrambling and guessing every time something breaks. It also creates a record of every incident, which helps spot patterns over time. Without it, every outage is chaos — different people handling it differently, no tracking, no accountability, and no way to know if things are actually getting better.
+What goes wrong when it's missing or done poorly?
+
+When there's no incident management practice, incidents get handled informally — someone shouts across the office, someone else "thinks" they fixed it, and there's no record of what happened. The same problems recur because nobody tracked them. High-priority issues sit unresolved because there's no triage system. Users have no idea what's happening or when it will be fixed because there's no communication process. Teams burn out because everything feels like a fire drill with no structure. Poorly done incident management also bleeds into lost customers — people stop trusting a service that goes down repeatedly with no visible effort to fix it.
+Real example (AWWDA context):
+
+Imagine AWWDA's internal HR system goes down on a payday. Without incident management, the IT team finds out via someone physically walking to their desk. There's no ticket raised, no priority assigned, no escalation path. Three people "look into it" separately without coordinating. Payroll is delayed for hours. With incident management in place, the moment the system goes down, an alert fires, a ticket is created, it's flagged as Priority 1 (critical, affects payroll processing), escalated immediately to the right team, and users get a notification saying "we're aware, working on it, estimated fix in 2 hours." The difference is night and day.
