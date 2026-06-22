@@ -1,14 +1,21 @@
 PRACTICE 1: INCIDENT MANAGEMENT
+
 What is it?
 
-Incident Management is the practice of restoring normal service operation as quickly as possible after something breaks or stops working. An "incident" in ITIL terms is any unplanned interruption to a service or reduction in the quality of a service. So when a server crashes, the internet goes down in an office, an app stops loading, or emails stop delivering — those are all incidents. The goal is not necessarily to find out why it happened (that's Problem Management's job), but simply to get things working again fast.
-The process follows a clear flow: detection → logging → classification and prioritization → diagnosis → resolution → closure. Each incident gets logged with details, assigned a priority based on how many people it affects and how critical the service is, and then routed to whoever can fix it fastest.
-Why does it matter?
+Basically, when something breaks, this is the practice that deals with fixing it fast so people can get back to work. 
+An incident is anything unplanned that disrupts a service — server goes down, app won't open, internet drops. 
+The point isn't to figure out the deep reason why, just to restore things quickly. 
+There's a flow to it: someone reports it, it gets logged, ranked by how serious it is, then sent to whoever can fix it and closed once it's resolved.
 
-Every minute a service is down costs the organization — in lost productivity, lost revenue, frustrated users, and damaged reputation. Incident Management creates a structured, repeatable way to respond so that teams aren't scrambling and guessing every time something breaks. It also creates a record of every incident, which helps spot patterns over time. Without it, every outage is chaos — different people handling it differently, no tracking, no accountability, and no way to know if things are actually getting better.
-What goes wrong when it's missing or done poorly?
+Why it matters?
 
-When there's no incident management practice, incidents get handled informally — someone shouts across the office, someone else "thinks" they fixed it, and there's no record of what happened. The same problems recur because nobody tracked them. High-priority issues sit unresolved because there's no triage system. Users have no idea what's happening or when it will be fixed because there's no communication process. Teams burn out because everything feels like a fire drill with no structure. Poorly done incident management also bleeds into lost customers — people stop trusting a service that goes down repeatedly with no visible effort to fix it.
-Real example (AWWDA context):
+Every minute something is down is costing the business time and money, and if there's no process, everyone just panics and handles 
+it differently each time. Having a system means things get fixed faster and there's a record of what happened.
 
-Imagine AWWDA's internal HR system goes down on a payday. Without incident management, the IT team finds out via someone physically walking to their desk. There's no ticket raised, no priority assigned, no escalation path. Three people "look into it" separately without coordinating. Payroll is delayed for hours. With incident management in place, the moment the system goes down, an alert fires, a ticket is created, it's flagged as Priority 1 (critical, affects payroll processing), escalated immediately to the right team, and users get a notification saying "we're aware, working on it, estimated fix in 2 hours." The difference is night and day.
+What goes wrong without it?
+
+People just shout across the office or message randomly, nothing gets logged, the same issues keep happening because no one's tracking them, and urgent stuff doesn't get prioritized over small stuff. Users are left guessing what's going on.
+
+Real example: 
+
+If AWWDA's payroll system goes down on payday and there's no incident process, IT only finds out because someone walks over to complain. No ticket, no priority, people scrambling separately. With incident management, the system flags it immediately, it's marked urgent because it's payroll, and staff get told of updates happening instead of being left in the dark.

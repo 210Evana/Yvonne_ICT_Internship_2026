@@ -1,14 +1,25 @@
-PRACTICE 5: SERVICE DESK
+PRACTICE 5: SERVICE 
+
 What is it?
 
-The Service Desk is the single point of contact between users and the IT department. It's where all communication about IT services flows — incidents get reported here, service requests get submitted here, questions get answered here. Think of it as the reception desk of the IT world. The ITIL 4 service desk practice provides guidance on how to run an IT service desk effectively. ManageEngine
-The Service Desk doesn't just log tickets — it handles first-line resolution (fixing simple issues immediately), escalates complex issues to the right technical teams, keeps users informed about the status of their requests, and acts as the face of IT to the rest of the organization. Modern service desks can be in-person, phone-based, chat-based, or self-service portals, often a combination of all four.
-Why does it matter?
 
-Without a service desk, users have no clear way to reach IT. They don't know who to call, where to go, or what to expect. The service desk centralizes all of this, making IT accessible and accountable. It also captures data — every interaction is logged, which feeds into Incident Management, Problem Management, and reporting. A well-run service desk is often the biggest factor in how users feel about the IT department.
-What goes wrong when it's missing or done poorly?
+This is the single point of contact for users to report issues or ask for things — basically the front door to IT. 
+It doesn't just log tickets; it also tries to solve simple problems right away, escalates the harder ones to the right people and keeps users updated on progress.
 
-Users contact whoever they know personally in IT, which means some people get fast help and others get ignored — support becomes unfair and inconsistent. IT staff get interrupted constantly by informal requests and can never focus. Nothing gets tracked, so management has no idea what IT is spending time on or where the biggest pain points are. Response times are unpredictable and there's no accountability. Users feel like IT is a black hole — they submit a request and never hear back. When the service desk is present but done poorly (understaffed, undertrained, slow), it creates frustration and erodes trust in the entire IT function.
-Real example (AWWDA context):
 
-A new staff member at AWWDA can't log into the internal system on their first day. Without a service desk, they wander around asking people, eventually find someone in IT, wait two hours for them to finish what they were doing, and finally get help at 4pm. Their whole first day is lost. With a proper service desk, they call or open a ticket, it's flagged as a new-employee login issue (standard, should be resolved in 30 minutes), someone calls them back within the hour, and they're set up before lunch.
+Why it matters?
+
+Without one clear place to go, people don't know who to contact or what to expect, so support becomes random and unfair. 
+A proper service desk makes IT accessible, keeps everything logged and is honestly the biggest thing shaping how people feel about the IT department overall.
+
+
+What goes wrong without it?
+
+People go to whoever they personally know in IT, so help is inconsistent. IT staff get interrupted nonstop with informal asks instead of working through a real queue. 
+Nothing's tracked, so management has no visibility into where time actually goes, and users feel ignored when there's no clear channel to follow up.
+
+
+Real example: 
+
+A new staff member at AWWDA can't log in on day one. Without a service desk, they wander around asking people and only get help by 4pm, losing their whole first day. 
+With one, they raise it through the proper channel, it's flagged as urgent since it's a new hire and they're sorted before lunch.

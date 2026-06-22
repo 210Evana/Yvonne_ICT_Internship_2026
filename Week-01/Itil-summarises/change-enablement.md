@@ -1,15 +1,29 @@
 PRACTICE 3: CHANGE ENABLEMENT
+
 What is it?
 
-Change Enablement is the practice of making sure that any change to IT systems, infrastructure, software, or processes is done in a controlled, assessed, and authorized way — without disrupting existing services or creating new problems. A "change" in ITIL terms means any modification to anything that could affect IT services: deploying a software update, changing a server configuration, migrating data to a new system, upgrading a network switch, patching a security vulnerability.
-ITIL 4 categorizes changes into three types. Standard changes are low-risk, pre-approved, routine ones (like a regular software update) that don't need special approval each time. Normal changes are assessed case-by-case, go through a review and approval process, and are scheduled. Emergency changes are urgent — needed immediately because of a critical security threat or major incident — and go through a fast-track approval.
-Change Enablement is responsible for maximizing the success rate of changes by assessing risks, authorizing changes, and managing change schedules effectively. ITSM.tools
-Why does it matter?
+This is about making sure any change to systems : software updates, server config changes, new installs, is checked and approved before going live, 
+so it doesn't accidentally break something else. 
 
-A huge percentage of IT outages are caused by poorly managed changes — someone deployed an update that broke something, or a configuration change conflicted with another system, or a patch was applied without testing it first. Change Enablement exists to prevent IT from breaking things in the process of trying to improve them. It also creates a record of every change made, so if something does break, teams can quickly look back and see what changed recently.
-What goes wrong when it's missing or done poorly?
+Changes get sorted into three types: 
+standard (routine, pre-approved, low risk), 
+normal (needs review and scheduling) and
+emergency (urgent, fast-tracked because of a security issue or major incident).
 
-Without Change Enablement, changes to infrastructure, software, or processes get implemented without proper assessment, potentially disrupting services or compromising security. Teams make changes at any time without coordinating with others — one team's update breaks another team's system. Changes go live during peak hours because nobody checked the calendar. A developer pushes code directly to production without testing, taking down the live website. There's no rollback plan when things go wrong so recovery takes hours instead of minutes. Auditors find no record of what changed and when, creating compliance problems. NovelVista
-Real example (AWWDA context):
+Why it matters?
 
-AWWDA's IT team wants to upgrade their database software. Without change enablement, the developer does it on a Tuesday afternoon, doesn't tell anyone, and it turns out the new version isn't compatible with the payroll system. Payroll goes down mid-processing. With change enablement, the upgrade would go through a risk assessment, be scheduled for a Saturday morning (low traffic), communicated to all affected teams in advance, tested in a staging environment first, and a rollback plan would be ready if anything goes wrong.
+A lot of outages happen because someone pushed a change without testing it properly or without checking if it conflicts with something else. 
+This practice exists to stop IT from breaking things while trying to fix or improve them.
+
+What goes wrong without it?
+
+-Changes go live at random times without warning anyone, 
+-conflicts happen between teams, 
+-no one tests before deploying, 
+-There's no plan to undo it if it fails. Things break and nobody can explain why because there's no record of what changed.
+
+Real example:
+
+If AWWDA upgrades their database software without going through change enablement, someone could do it on an afternoon, and
+it turns out incompatible with payroll, and payroll crashes mid-process. With change enablement, that upgrade gets tested first, 
+scheduled for a quiet time like a Saturday and everyone affected is told in advance.
